@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The IT work Chinnachart Ongartitthichai builds and runs himself across a five-branch BYD dealership: internal platform, ERP, Looker Studio dashboards, LINE automation, web and AI. ไทย / English / 中文.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Inside the Hi-Class Stack">
+<meta property="og:description" content="The IT work Chinnachart Ongartitthichai builds and runs himself across a five-branch BYD dealership: internal platform, ERP, Looker Studio dashboards, LINE automation, web and AI. ไทย / English / 中文.">
+<meta property="og:type" content="profile">
+<title>Inside the Hi-Class Stack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+
+
+<link rel="stylesheet" href="styles.css">
+<!-- Google Analytics (GA4) — นับผู้เข้าชม ใช้ property เดียวกับ hiclassevcar.com -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N9E2XK4ZRS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-N9E2XK4ZRS');
+</script>
+</head>
+<body>
+
+<div class="wrap">
+
+  <aside class="rail">
+    <a class="backlink" href="index.html">
+      <span class="l en">Back to intro</span><span class="l th">กลับหน้าแนะนำตัว</span><span class="l zh">返回自我介绍</span>
+    </a>
+
+    <figure class="portrait">
+      <img src="portrait.webp" alt="Chinnachart Ongartitthichai">
+    </figure>
+
+    <div>
+      <h2 class="name">
+        <span class="l en">Chinnachart<span class="surname">Ongartitthichai</span></span>
+        <span class="l th">ชินชาติ<span class="surname">องอาจอิทธิชัย</span></span>
+        <span class="l zh">柯力杰</span>
+      </h2>
+      <div class="role l en">General Manager · Dealer Principal</div>
+      <div class="role l th">ผู้จัดการทั่วไป · Dealer Principal</div>
+      <div class="role l zh">总经理 · 经销商负责人</div>
+      <div class="company l en">Hi-Class EV Car · BYD Thailand</div>
+      <div class="company l th">ไฮ-คลาส อีวีคาร์ · BYD</div>
+      <div class="company l zh">Hi-Class EV Car · 比亚迪</div>
+    </div>
+
+    <div class="langbar" role="group" aria-label="Language">
+      <button type="button" data-set="th" aria-pressed="true">ไทย</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" data-set="zh" aria-pressed="false">中文</button>
+    </div>
+
+    <nav class="railnav">
+      <a href="#map"><span class="num">01</span><span class="l en">How it fits together</span><span class="l th">ภาพรวมของระบบ</span><span class="l zh">系统全貌</span></a>
+      <a href="#systems"><span class="num">02</span><span class="l en">Internal systems</span><span class="l th">ระบบภายใน</span><span class="l zh">内部系统</span></a>
+      <a href="#data"><span class="num">03</span><span class="l en">Data &amp; dashboards</span><span class="l th">ข้อมูลและแดชบอร์ด</span><span class="l zh">数据与仪表板</span></a>
+      <a href="#auto"><span class="num">04</span><span class="l en">Automation</span><span class="l th">ระบบอัตโนมัติ</span><span class="l zh">自动化</span></a>
+      <a href="#web"><span class="num">05</span><span class="l en">Web &amp; growth</span><span class="l th">เว็บและการตลาด</span><span class="l zh">网站与增长</span></a>
+      <a href="#ai"><span class="num">06</span><span class="l en">AI in the business</span><span class="l th">AI ในธุรกิจ</span><span class="l zh">业务中的 AI</span></a>
+      <a href="#tools"><span class="num">07</span><span class="l en">Tool index</span><span class="l th">เครื่องมือทั้งหมด</span><span class="l zh">工具总览</span></a>
+    </nav>
+
+    <div class="railcontact">
+      <a href="mailto:chinnachart.o@gmail.com"><span class="k">Email</span>chinnachart.o@gmail.com</a>
+      <a href="https://line.me/ti/p/~Titleist128" target="_blank" rel="noopener"><span class="k">LINE</span>Titleist128</a>
+      <a href="https://www.linkedin.com/in/chinnachart-o-198200191/" target="_blank" rel="noopener"><span class="k">LinkedIn</span>chinnachart-o</a>
+    </div>
+  </aside>
+
+  <main>
+
+    <div class="hero">
+      <div class="eyebrow l en">Technology · what I build and run</div>
+      <div class="eyebrow l th">งานเทคโนโลยี · สิ่งที่ผมสร้างและดูแลเอง</div>
+      <div class="eyebrow l zh">技术 · 我亲手打造与维运的部分</div>
+
+      <h1 class="thesis">
+        <span class="l en">No IT department. <span class="accent">Everything here runs in production.</span></span>
+        <span class="l th">ไม่มีแผนกไอที <span class="accent">ทุกอย่างในหน้านี้รันอยู่จริง</span></span>
+        <span class="l zh">没有 IT 部门。<span class="accent">这里的每一套都在实际运行。</span></span>
+      </h1>
+
+      <p class="lede">
+        <span class="l en">I'm not a CTO and we don't have an IT team. Every system on this page is live across five BYD branches and a body &amp; paint centre — designed, built and maintained by me, alongside running the business. That constraint is the point: I only build what the floor will actually use tomorrow morning.</span>
+        <span class="l th">ผมไม่ใช่ CTO และเราไม่มีทีมไอที ทุกระบบในหน้านี้ใช้งานจริงอยู่ใน 5 สาขา BYD และศูนย์ซ่อมสี-ตัวถัง ผมออกแบบ เขียน และดูแลเองควบคู่ไปกับการบริหารธุรกิจ ข้อจำกัดนี้แหละคือหัวใจ — ผมสร้างเฉพาะสิ่งที่หน้างานจะหยิบไปใช้จริงในเช้าวันรุ่งขึ้น</span>
+        <span class="l zh">我不是 CTO，公司也没有 IT 团队。这一页上的每一套系统都实际运行在 5 家比亚迪分店与钣金烤漆中心里，全部由我在经营业务之余亲自设计、开发与维护。这个限制本身就是重点——我只做隔天早上第一线真的会用的东西。</span>
+      </p>
+    </div>
+
+    <!-- 01 MAP -->
+    <section class="block" id="map">
+      <div class="sect-head">
+        <span class="sect-num">01</span>
+        <h2 class="sect-title">
+          <span class="l en">How it fits together</span>
+          <span class="l th">ภาพรวมของระบบ</span>
+          <span class="l zh">系统全貌</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+
+      <figure class="diagram">
+        <div class="scroll"><svg viewBox="0 0 722 532" role="img" aria-label="A five-stage loop. Acquisition: the hiclassevcar.com site, Google Ads and GA4 bring leads in. The floor: five showrooms, the body and paint centre, and stock and red-plate handling create the work. Capture: AppSheet forms, the internal ERP and Apps Script record it. Data: Supabase PostgreSQL with auth, backup and webhooks holds it. Surfaces: Looker Studio dashboards, automatic LINE notifications and the Cinco internal web app are what the team sees. What the dashboards show feeds back and changes the ad budget and the process.">
+<defs>
+<marker id="dgar" viewBox="0 0 10 8" refX="9.5" refY="4" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 L10 4 L0 8 Z" class="dg-arrow"/></marker>
+<marker id="dgara" viewBox="0 0 10 8" refX="9.5" refY="4" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 L10 4 L0 8 Z" class="dg-arrow-a"/></marker>
+</defs>
+<rect class="dg-band" x="116" y="26" width="592" height="72" rx="2"/>
+<text class="dg-stage" x="104" y="66" text-anchor="end">ACQUISITION</text>
+<rect class="dg-box" x="126" y="36" width="180" height="52" rx="2"/>
+<text class="dg-t" x="216" y="59" text-anchor="middle">hiclassevcar.com</text>
+<text class="dg-t-sm" x="216" y="75" text-anchor="middle">WordPress · Plesk</text>
+<rect class="dg-box" x="322" y="36" width="180" height="52" rx="2"/>
+<text class="dg-t" x="412" y="59" text-anchor="middle">Google Ads</text>
+<text class="dg-t-sm" x="412" y="75" text-anchor="middle">Pmax · Demand Gen</text>
+<rect class="dg-box" x="518" y="36" width="180" height="52" rx="2"/>
+<text class="dg-t" x="608" y="67" text-anchor="middle">GA4 · SEO · SEM</text>
+<line class="dg-edge" x1="412" y1="100" x2="412" y2="122" marker-end="url(#dgar)"/>
+<text class="dg-lab" x="426" y="114">leads walk in</text>
+<rect class="dg-band" x="116" y="124" width="592" height="72" rx="2"/>
+<text class="dg-stage" x="104" y="164" text-anchor="end">THE FLOOR</text>
+<rect class="dg-box" x="126" y="134" width="180" height="52" rx="2"/>
+<text class="dg-t" x="216" y="165" text-anchor="middle">Showroom × 5</text>
+<rect class="dg-box" x="322" y="134" width="180" height="52" rx="2"/>
+<text class="dg-t" x="412" y="165" text-anchor="middle">Body &amp; Paint</text>
+<rect class="dg-box" x="518" y="134" width="180" height="52" rx="2"/>
+<text class="dg-t" x="608" y="165" text-anchor="middle">Stock · Red plate</text>
+<line class="dg-edge" x1="412" y1="198" x2="412" y2="220" marker-end="url(#dgar)"/>
+<text class="dg-lab" x="426" y="212">work is created</text>
+<rect class="dg-band" x="116" y="222" width="592" height="72" rx="2"/>
+<text class="dg-stage" x="104" y="262" text-anchor="end">CAPTURE</text>
+<rect class="dg-box" x="126" y="232" width="180" height="52" rx="2"/>
+<text class="dg-t" x="216" y="255" text-anchor="middle">AppSheet</text>
+<text class="dg-t-sm" x="216" y="271" text-anchor="middle">forms on the floor</text>
+<rect class="dg-box" x="322" y="232" width="180" height="52" rx="2"/>
+<text class="dg-t" x="412" y="263" text-anchor="middle">Internal ERP</text>
+<rect class="dg-box" x="518" y="232" width="180" height="52" rx="2"/>
+<text class="dg-t" x="608" y="263" text-anchor="middle">Apps Script</text>
+<line class="dg-edge" x1="412" y1="296" x2="412" y2="318" marker-end="url(#dgar)"/>
+<text class="dg-lab" x="426" y="310">lands in one database</text>
+<rect class="dg-band" x="116" y="320" width="592" height="72" rx="2"/>
+<text class="dg-stage" x="104" y="360" text-anchor="end">DATA</text>
+<rect class="dg-box" x="224" y="330" width="180" height="52" rx="2"/>
+<text class="dg-t" x="314" y="353" text-anchor="middle">Supabase</text>
+<text class="dg-t-sm" x="314" y="369" text-anchor="middle">PostgreSQL</text>
+<rect class="dg-box" x="420" y="330" width="180" height="52" rx="2"/>
+<text class="dg-t" x="510" y="361" text-anchor="middle">Auth · Backup · Webhook</text>
+<line class="dg-edge" x1="412" y1="394" x2="412" y2="416" marker-end="url(#dgar)"/>
+<text class="dg-lab" x="426" y="408">query · push</text>
+<rect class="dg-band" x="116" y="418" width="592" height="72" rx="2"/>
+<text class="dg-stage" x="104" y="458" text-anchor="end">SURFACES</text>
+<rect class="dg-box" x="126" y="428" width="180" height="52" rx="2"/>
+<text class="dg-t" x="216" y="451" text-anchor="middle">Looker Studio</text>
+<text class="dg-t-sm" x="216" y="467" text-anchor="middle">dashboards</text>
+<rect class="dg-box" x="322" y="428" width="180" height="52" rx="2"/>
+<text class="dg-t" x="412" y="451" text-anchor="middle">LINE</text>
+<text class="dg-t-sm" x="412" y="467" text-anchor="middle">auto notifications</text>
+<rect class="dg-box-a" x="518" y="428" width="180" height="52" rx="2"/>
+<text class="dg-t" x="608" y="451" text-anchor="middle">Cinco</text>
+<text class="dg-t-sm" x="608" y="467" text-anchor="middle">internal web app</text>
+<path class="dg-edge-a" d="M 412 490 V 510 H 14 V 12 H 412 V 20" marker-end="url(#dgara)"/>
+<text class="dg-lab-a" x="398" y="503" text-anchor="end">dashboards change the budget and the process</text>
+</svg></div>
+        <figcaption>
+          <span class="l en">One loop, five stages. Ads and the website bring people in; the showroom, body shop and stock yard turn them into work; AppSheet, the ERP and Apps Script capture that work where it happens; Supabase holds it; and dashboards, LINE alerts and the Cinco web app are the only parts most of the team ever touch. What the dashboards show then changes the ad budget and the process — which is why owning both ends matters.</span>
+          <span class="l th">วงจรเดียว ห้าขั้น — โฆษณาและเว็บไซต์พาคนเข้ามา โชว์รูม ศูนย์ซ่อมสี และลานสต็อกเปลี่ยนคนเหล่านั้นเป็นงาน AppSheet ERP และ Apps Script บันทึกงานตรงจุดที่มันเกิด Supabase เก็บข้อมูลไว้ ส่วนแดชบอร์ด การแจ้งเตือนทาง LINE และเว็บแอป Cinco คือสิ่งเดียวที่คนส่วนใหญ่ในทีมได้สัมผัส และตัวเลขบนแดชบอร์ดนั่นเองที่ย้อนกลับไปเปลี่ยนงบโฆษณาและกระบวนการทำงาน — นี่คือเหตุผลที่การถือทั้งสองปลายไว้เองถึงสำคัญ</span>
+          <span class="l zh">一个闭环，五个阶段。广告与网站把人带进来；展厅、钣金车间与库存区把人变成工单；AppSheet、ERP 与 Apps Script 在现场就地记录；Supabase 保存数据；而仪表板、LINE 通知与 Cinco 网页应用，是团队大多数人唯一会接触到的部分。仪表板上的数字回过头改变广告预算与作业流程——这正是两端都握在自己手里的意义。</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 SYSTEMS -->
+    <section class="block" id="systems">
+      <div class="sect-head">
+        <span class="sect-num">02</span>
+        <h2 class="sect-title">
+          <span class="l en">Internal systems</span><span class="l th">ระบบภายใน</span><span class="l zh">内部系统</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+      <div class="spec">
+
+        <div class="srow">
+          <div class="rk">Cinco<span class="sub">In-house platform</span></div>
+          <div class="rv">
+            <p>
+              <span class="l en">The internal platform I designed and wrote myself — the one place work from all five branches comes together, instead of five sets of spreadsheets that disagree with each other. Cinco — five, one for each branch.</span>
+              <span class="l th">ระบบภายในที่ผมออกแบบและเขียนเองทั้งหมด เป็นที่เดียวที่งานของทั้ง 5 สาขามารวมกัน แทนที่จะเป็นไฟล์ Excel ห้าชุดที่ตัวเลขไม่ตรงกัน ชื่อ Cinco มาจากเลขห้า — สาขาละหนึ่ง</span>
+              <span class="l zh">由我自己设计并撰写的内部平台——让 5 家分店的工作汇集到同一处，取代五套彼此对不上的表格。Cinco 就是「五」，一间分店一个。</span>
+            </p>
+            <div class="tools"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Supabase</span><span class="tag">Vercel</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Internal ERP</span><span class="l th">ระบบ ERP ภายใน</span><span class="l zh">内部 ERP</span>
+            <span class="sub">Migration &amp; ownership</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Led the migration of the whole back office onto a new ERP — mapping how the business actually runs, restructuring the data, and getting five branches across without stopping work. I still own the process design.</span>
+              <span class="l th">นำการย้ายระบบหลังบ้านทั้งองค์กรไปสู่ ERP ใหม่ ตั้งแต่ถอดกระบวนการทำงานจริง จัดโครงสร้างข้อมูลใหม่ ไปจนถึงพาทั้ง 5 สาขาข้ามระบบโดยงานไม่สะดุด และยังเป็นคนดูแลการออกแบบกระบวนการเองจนถึงวันนี้</span>
+              <span class="l zh">主导整个后台迁移到新 ERP——梳理业务真实运作方式、重构资料结构，并在不中断营运下带 5 家分店完成切换；流程设计至今仍由我负责。</span>
+            </p>
+            <div class="tools"><span class="tag">ERP</span><span class="tag">Data mapping</span><span class="tag">Change mgmt</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">Supabase<span class="sub">Data layer</span></div>
+          <div class="rv">
+            <p>
+              <span class="l en">PostgreSQL as the single source of truth, with user authentication and scheduled backups — so an internal tool can be trusted with real operational data, not just a copy of it.</span>
+              <span class="l th">ใช้ PostgreSQL เป็นแหล่งข้อมูลจริงเพียงแหล่งเดียว พร้อมระบบยืนยันตัวตนผู้ใช้และการสำรองข้อมูลตามรอบ เพื่อให้เครื่องมือภายในเชื่อถือได้กับข้อมูลปฏิบัติการจริง ไม่ใช่แค่สำเนา</span>
+              <span class="l zh">以 PostgreSQL 作为唯一可信来源，搭配使用者身分验证与定期备份——让内部工具能真正承载营运资料，而不只是它的副本。</span>
+            </p>
+            <div class="tools"><span class="tag">PostgreSQL</span><span class="tag">Auth</span><span class="tag">Backup</span><span class="tag">SQL</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 03 DATA -->
+    <section class="block" id="data">
+      <div class="sect-head">
+        <span class="sect-num">03</span>
+        <h2 class="sect-title">
+          <span class="l en">Data &amp; dashboards</span><span class="l th">ข้อมูลและแดชบอร์ด</span><span class="l zh">数据与仪表板</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+      <div class="spec">
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Body &amp; paint flow</span><span class="l th">กระดานงานซ่อมสี-ตัวถัง</span><span class="l zh">钣金烤漆流程板</span>
+            <span class="sub">Realtime dashboard</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">A live board of every car in the body shop and which stage it's sitting at. Before it existed, "where is my car?" was a phone call to a supervisor; now it's a glance.</span>
+              <span class="l th">กระดานสถานะรถทุกคันในศูนย์ซ่อมสี-ตัวถัง เห็นแบบเรียลไทม์ว่าคันไหนค้างอยู่ขั้นตอนไหน ก่อนหน้านี้คำถาม "รถผมถึงไหนแล้ว" ต้องโทรถามหัวหน้าช่าง ตอนนี้แค่เหลือบมอง</span>
+              <span class="l zh">车间内每一台车的即时状态板，一眼看出卡在哪个工序。以前「我的车到哪了」要打电话问领班，现在只需一瞥。</span>
+            </p>
+            <div class="tools"><span class="tag">Looker Studio</span><span class="tag">Realtime</span><span class="tag">Apps Script</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Stock matching</span><span class="l th">จับคู่สต็อกรถ</span><span class="l zh">库存配对</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Matching cars in stock against bookings and the delivery queue, so sales know instantly which unit is free, which is spoken for, and what is genuinely available to promise a customer.</span>
+              <span class="l th">จับคู่รถในสต็อกกับใบจองและคิวส่งมอบ ทีมขายจึงรู้ทันทีว่าคันไหนว่าง คันไหนมีเจ้าของแล้ว และรับปากลูกค้าได้จริงแค่ไหน</span>
+              <span class="l zh">将库存车辆与订单及交车排程配对，业务立刻知道哪台可售、哪台已被预订，也才敢对客户做出承诺。</span>
+            </p>
+            <div class="tools"><span class="tag">SQL</span><span class="tag">AppSheet</span><span class="tag">ERP</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Red plate matching</span><span class="l th">จับคู่ป้ายแดง</span><span class="l zh">红牌配对</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Tracking which temporary dealer plate is on which car and with whom — a small piece of admin that turns into a real compliance problem the moment nobody can answer it.</span>
+              <span class="l th">ติดตามว่าป้ายแดงแผ่นไหนอยู่กับรถคันไหนและใครถืออยู่ — เรื่องเล็กๆ ทางเอกสารที่กลายเป็นปัญหาจริงทันทีที่ไม่มีใครตอบได้</span>
+              <span class="l zh">追踪每一面临时试车牌在哪台车上、由谁保管——看似琐碎的行政细节，一旦无人答得出来就是实实在在的合规风险。</span>
+            </p>
+            <div class="tools"><span class="tag">AppSheet</span><span class="tag">Looker Studio</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Business analytics</span><span class="l th">การวิเคราะห์เชิงธุรกิจ</span><span class="l zh">业务分析</span>
+            <span class="sub">Looker Studio · Apps Script · AppSheet</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Dashboards branch managers open themselves instead of waiting for a monthly report, fed by Apps Script pulling and reshaping data between systems, and by AppSheet forms that let the floor record things where they happen rather than on paper first.</span>
+              <span class="l th">แดชบอร์ดที่ผู้จัดการสาขาเปิดดูเองได้ ไม่ต้องรอรายงานรายเดือน เบื้องหลังคือ Apps Script ที่ดึงและแปลงข้อมูลระหว่างระบบให้อัตโนมัติ และฟอร์ม AppSheet ที่ให้หน้างานบันทึกตรงจุด แทนการเขียนกระดาษแล้วมาคีย์ซ้ำ</span>
+              <span class="l zh">分店经理可自行打开的仪表板，不必等月报；背后由 Apps Script 自动在系统之间抓取与转换数据，并以 AppSheet 表单让第一线就地记录，而非先写纸本再重新键入。</span>
+            </p>
+            <div class="tools"><span class="tag">Looker Studio</span><span class="tag">Apps Script API</span><span class="tag">AppSheet</span><span class="tag">Google Sheets</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 04 AUTOMATION -->
+    <section class="block" id="auto">
+      <div class="sect-head">
+        <span class="sect-num">04</span>
+        <h2 class="sect-title">
+          <span class="l en">Automation &amp; notifications</span><span class="l th">ระบบอัตโนมัติและการแจ้งเตือน</span><span class="l zh">自动化与通知</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+      <div class="spec">
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">LINE notifications</span><span class="l th">แจ้งเตือนผ่าน LINE</span><span class="l zh">LINE 通知</span>
+            <span class="sub">Messaging API · Webhook</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">The team already lives in LINE, so that is where the system speaks to them: a job stuck too long, a booking that needs an answer, a target hit — pushed automatically the moment it happens, instead of surfacing in a report a week later.</span>
+              <span class="l th">ทีมอยู่บน LINE อยู่แล้ว ระบบก็เลยคุยกับพวกเขาที่นั่น — งานที่ค้างนานเกินไป ใบจองที่รอคำตอบ ยอดที่ถึงเป้า ถูกส่งเข้าไปอัตโนมัติทันทีที่เกิดขึ้น ไม่ใช่ไปโผล่ในรายงานอีกหนึ่งสัปดาห์ถัดมา</span>
+              <span class="l zh">团队本来就活在 LINE 上，系统就在那里对他们说话：卡太久的工单、等回覆的订单、达标的业绩——事件发生当下自动推送，而不是一周后才在报表里出现。</span>
+            </p>
+            <div class="tools"><span class="tag">LINE Messaging API</span><span class="tag">Webhook</span><span class="tag">Apps Script</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Realtime automation</span><span class="l th">งานอัตโนมัติแบบเรียลไทม์</span><span class="l zh">即时自动化</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Webhooks wiring the pieces together so data moves on its own: a form submitted on the floor updates the database, the dashboard, and the right LINE group without anyone re-typing it.</span>
+              <span class="l th">ใช้ webhook เชื่อมชิ้นส่วนต่างๆ เข้าด้วยกัน ให้ข้อมูลวิ่งเอง — ฟอร์มที่หน้างานกดส่ง จะอัปเดตฐานข้อมูล แดชบอร์ด และกลุ่ม LINE ที่เกี่ยวข้อง โดยไม่ต้องมีใครมาคีย์ซ้ำ</span>
+              <span class="l zh">以 webhook 把各环节接起来，让数据自己流动：现场送出的一张表单，会同时更新资料库、仪表板与对应的 LINE 群组，无需任何人重打一次。</span>
+            </p>
+            <div class="tools"><span class="tag">Webhook</span><span class="tag">API integration</span><span class="tag">Supabase</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 05 WEB -->
+    <section class="block" id="web">
+      <div class="sect-head">
+        <span class="sect-num">05</span>
+        <h2 class="sect-title">
+          <span class="l en">Web &amp; growth</span><span class="l th">เว็บไซต์และการตลาดดิจิทัล</span><span class="l zh">网站与增长</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+      <div class="spec">
+
+        <div class="srow">
+          <div class="rk">hiclassevcar.com<span class="sub">Live</span></div>
+          <div class="rv">
+            <p>
+              <span class="l en">Our company site, online now — <a class="live" href="https://hiclassevcar.com" target="_blank" rel="noopener">hiclassevcar.com</a>. I own it end to end: hosting on Plesk, WordPress, content, and the analytics behind it.</span>
+              <span class="l th">เว็บไซต์บริษัทที่ออนไลน์อยู่ตอนนี้ — <a class="live" href="https://hiclassevcar.com" target="_blank" rel="noopener">hiclassevcar.com</a> ผมดูแลเองตั้งแต่ต้นจนจบ ทั้งโฮสต์บน Plesk, WordPress, คอนเทนต์ และการวัดผลเบื้องหลัง</span>
+              <span class="l zh">公司官网，目前上线中——<a class="live" href="https://hiclassevcar.com" target="_blank" rel="noopener">hiclassevcar.com</a>。从主机（Plesk）、WordPress、内容到背后的成效追踪，全部由我负责。</span>
+            </p>
+            <div class="tools"><span class="tag">WordPress</span><span class="tag">Plesk</span><span class="tag">Web hosting</span><span class="tag">Vercel</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Paid acquisition</span><span class="l th">โฆษณาและการหาลูกค้า</span><span class="l zh">付费获客</span>
+            <span class="sub">Google Ads</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Running Performance Max and Demand Gen alongside search — and, because I also own the ERP, judging them on cars delivered rather than on clicks.</span>
+              <span class="l th">รัน Performance Max และ Demand Gen ควบคู่กับ Search และเพราะผมถือ ERP อยู่ในมือด้วย จึงวัดผลกันที่จำนวนรถที่ส่งมอบจริง ไม่ใช่แค่จำนวนคลิก</span>
+              <span class="l zh">同时操作 Performance Max、Demand Gen 与搜寻广告；由于 ERP 也在我手上，衡量标准是实际交车数，而不是点击数。</span>
+            </p>
+            <div class="tools"><span class="tag">Performance Max</span><span class="tag">Demand Gen</span><span class="tag">SEM</span><span class="tag">Google Ads</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Measurement &amp; SEO</span><span class="l th">การวัดผลและ SEO</span><span class="l zh">成效追踪与 SEO</span>
+            <span class="sub">GA4 · Google Analytics</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">GA4 set up so the funnel is legible from first click to showroom visit, plus the unglamorous SEO work that keeps five branches findable when someone searches for a BYD service centre nearby.</span>
+              <span class="l th">วาง GA4 ให้อ่านฟันเนลได้ตั้งแต่คลิกแรกจนถึงการเดินเข้าโชว์รูม บวกกับงาน SEO ที่ไม่หวือหวาแต่ทำให้ทั้ง 5 สาขาถูกค้นเจอเวลามีคนหาศูนย์บริการ BYD ใกล้ตัว</span>
+              <span class="l zh">建置 GA4，让漏斗从第一次点击到进店都看得清楚；再加上不起眼却关键的 SEO，让有人搜寻附近的 BYD 服务中心时，5 家分店都找得到。</span>
+            </p>
+            <div class="tools"><span class="tag">GA4</span><span class="tag">Google Analytics</span><span class="tag">SEO</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 06 AI -->
+    <section class="block" id="ai">
+      <div class="sect-head">
+        <span class="sect-num">06</span>
+        <h2 class="sect-title">
+          <span class="l en">AI in the business</span><span class="l th">AI ในธุรกิจ</span><span class="l zh">业务中的 AI</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+      <div class="spec">
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">AI in the workflow</span><span class="l th">AI ในกระบวนการทำงาน</span><span class="l zh">流程中的 AI</span>
+            <span class="sub">Gemini · Claude</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">Used where it earns its place: summarising operational data, taking the weight out of paperwork, and answering a question about the database in plain language instead of waiting for someone to write the query.</span>
+              <span class="l th">ใช้ในจุดที่มันคุ้มจริง — สรุปข้อมูลการดำเนินงาน ลดภาระงานเอกสาร และตอบคำถามเกี่ยวกับฐานข้อมูลด้วยภาษาคนธรรมดา แทนที่จะรอให้ใครสักคนมาเขียนคิวรี</span>
+              <span class="l zh">用在真正划算的地方：汇整营运数据、减轻文书负担，并以日常语言回答关于资料库的问题，不必等人来写查询。</span>
+            </p>
+            <div class="tools"><span class="tag">Gemini</span><span class="tag">Claude</span><span class="tag">LLM</span></div>
+          </div>
+        </div>
+
+        <div class="srow">
+          <div class="rk">
+            <span class="l en">Building with AI</span><span class="l th">สร้างงานด้วย AI</span><span class="l zh">用 AI 来开发</span>
+            <span class="sub">Claude Code · Artifacts · Cowork</span>
+          </div>
+          <div class="rv">
+            <p>
+              <span class="l en">How a one-person IT department keeps up: I build and ship internal tools with AI in the loop, wired straight into the services they run on through connectors — Supabase, Vercel, Google Drive, Chrome, Canvas.</span>
+              <span class="l th">นี่คือวิธีที่แผนกไอทีขนาดหนึ่งคนตามงานทัน — ผมสร้างและส่งเครื่องมือภายในโดยมี AI อยู่ในกระบวนการ และต่อตรงเข้ากับบริการที่ระบบวิ่งอยู่ผ่าน connector ทั้ง Supabase, Vercel, Google Drive, Chrome และ Canvas</span>
+              <span class="l zh">这就是一人 IT 部门跟得上进度的方式：让 AI 参与整个开发流程，并透过 connector 直接接上系统所依赖的服务——Supabase、Vercel、Google Drive、Chrome、Canvas。</span>
+            </p>
+            <div class="tools"><span class="tag">Claude Code</span><span class="tag">Artifacts</span><span class="tag">Cowork</span><span class="tag">Connectors</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 07 TOOL INDEX -->
+    <section class="block" id="tools">
+      <div class="sect-head">
+        <span class="sect-num">07</span>
+        <h2 class="sect-title">
+          <span class="l en">Tool index</span><span class="l th">เครื่องมือทั้งหมด</span><span class="l zh">工具总览</span>
+        </h2>
+        <span class="sect-rule"></span>
+      </div>
+      <div class="toolindex">
+        <section>
+          <h3><span class="l en">Build</span><span class="l th">พัฒนา</span><span class="l zh">开发</span></h3>
+          <div class="tools">
+            <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS</span>
+            <span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">SQL</span>
+            <span class="tag">Vercel</span><span class="tag">Plesk</span><span class="tag">WordPress</span>
+            <span class="tag">Auth</span><span class="tag">Backup</span>
+          </div>
+        </section>
+        <section>
+          <h3><span class="l en">Data &amp; automation</span><span class="l th">ข้อมูลและอัตโนมัติ</span><span class="l zh">数据与自动化</span></h3>
+          <div class="tools">
+            <span class="tag">Looker Studio</span><span class="tag">Apps Script API</span><span class="tag">AppSheet</span>
+            <span class="tag">Google Sheets</span><span class="tag">LINE Messaging API</span><span class="tag">Webhook</span>
+            <span class="tag">Realtime dashboard</span><span class="tag">ERP</span>
+          </div>
+        </section>
+        <section>
+          <h3><span class="l en">Growth</span><span class="l th">การตลาด</span><span class="l zh">增长</span></h3>
+          <div class="tools">
+            <span class="tag">GA4</span><span class="tag">Google Analytics</span><span class="tag">Google Ads</span>
+            <span class="tag">Performance Max</span><span class="tag">Demand Gen</span><span class="tag">SEM</span><span class="tag">SEO</span>
+          </div>
+        </section>
+        <section>
+          <h3><span class="l en">AI</span><span class="l th">AI</span><span class="l zh">AI</span></h3>
+          <div class="tools">
+            <span class="tag">Claude</span><span class="tag">Gemini</span><span class="tag">Claude Code</span>
+            <span class="tag">Artifacts</span><span class="tag">Cowork</span><span class="tag">Connectors</span>
+            <span class="tag">Google Drive</span><span class="tag">Chrome</span><span class="tag">Canvas</span>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <div class="contact">
+      <p class="say">
+        <span class="l en">Want the detail behind any of these? Ask me.</span>
+        <span class="l th">อยากรู้เบื้องหลังตัวไหนเป็นพิเศษ ถามได้เลยครับ</span>
+        <span class="l zh">想了解其中哪一项的细节？欢迎问我。</span>
+      </p>
+      <div class="btns">
+        <a class="btn primary" href="https://line.me/ti/p/~Titleist128" target="_blank" rel="noopener">LINE</a>
+        <a class="btn" href="mailto:chinnachart.o@gmail.com">Email</a>
+        <a class="btn" href="index.html"><span class="l en">Back to intro</span><span class="l th">กลับหน้าแนะนำตัว</span><span class="l zh">返回自我介绍</span></a>
+      </div>
+    </div>
+
+    <footer>
+      <span>Chinnachart Ongartitthichai · Hi-Class EV Car</span>
+      <span>ไทย · English · 中文</span>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btns = document.querySelectorAll('.langbar button');
+  function set(lang){
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : lang);
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.set === lang)); });
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ set(b.dataset.set); }); });
+  set('th');
+})();
+</script>
+
+</body>
+</html>
