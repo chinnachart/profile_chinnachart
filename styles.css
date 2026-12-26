@@ -5,11 +5,11 @@
   --surface-2:#EDEEEA;
   --ink:#16191B;
   --ink-2:#414A4D;
-  --muted:#717A7D;
+  --muted:#5F676A;
   --rule:#DEDFDA;
   --accent:#0E4F4A;
   --accent-soft:#E4EEEC;
-  --brass:#77706A;
+  --brass:#6B655F;
   --shadow:none;
 
   --f-display:"Source Serif 4",Georgia,"Times New Roman",serif;
@@ -476,3 +476,12 @@ body{overflow-wrap:break-word}
 
 .pb small .th{font-family:var(--f-th);text-transform:none;letter-spacing:0;font-size:12px}
 .pb small .zh{font-family:var(--f-zh);text-transform:none;letter-spacing:0;font-size:12px}
+
+/* === UI/UX audit (touch targets): 44px tap height on touch screens === */
+@media (pointer:coarse){
+  .langbar button{min-height:44px;min-width:44px}
+  .railcontact a,.railnav a,.bc-row,.backlink{min-height:44px;display:flex;align-items:center}
+  .contact .btns .btn,.btns .btn{min-height:44px}
+  .brandmark{min-height:44px;display:inline-flex;align-items:center}
+}
+.railcontact a{min-height:28px;display:flex;align-items:center}
