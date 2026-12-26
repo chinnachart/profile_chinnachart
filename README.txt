@@ -23,8 +23,8 @@ Chinnachart Ongartitthichai — personal site
 
 ถ้าจะใช้โดเมนของตัวเอง
 ----------------------
-Vercel > Settings > Domains > ใส่ chinnachart.hiclassevcar.com
-Vercel จะให้ค่า CNAME เฉพาะโปรเจกต์คุณมา เอาไปใส่ใน DNS ของ hiclassevcar.com
+Vercel > Settings > Domains > ใส่ chinnachart.rubtamweb.com
+Vercel จะให้ค่า CNAME เฉพาะโปรเจกต์คุณมา (DNS ของ rubtamweb.com อยู่บน Vercel แล้ว)
 
 การแก้ข้อความ
 -------------
