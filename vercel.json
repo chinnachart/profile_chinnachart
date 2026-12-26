@@ -1,4 +1,12 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "chinnachart.hiclassevcar.com" }],
+      "destination": "https://chinnachart.rubtamweb.com/:path*",
+      "permanent": true
+    }
+  ]
 }
